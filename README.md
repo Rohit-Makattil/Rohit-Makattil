@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=4000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Hi+👋+I'm+Rohit+Makattil;AI+%26+Data+Science+Student;Full+Stack+Developer;Building+AI+Agents+%26+Automation+Systems;Graphic+Designer+%7C+Hackathon+Organizer;Always+Learning+New+Technologies+🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=4000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Hi+👋+I'm+Rohit+Makattil;AI+%26+Data+Science+Student;Assistant+Software+Engineer+at+TCS;Full+Stack+Developer;Building+AI+Agents+%26+Automation+Systems;Graphic+Designer+%7C+Hackathon+Organizer;Always+Learning+New+Technologies+🚀" />
 
 </div>
 
